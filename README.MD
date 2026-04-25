@@ -6,6 +6,6 @@
 
 <p align="center">
   <a href="http://t.me/edunks" target="_blank">
-    <img src="https://img.shields.io/badge/Falar_no_Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
